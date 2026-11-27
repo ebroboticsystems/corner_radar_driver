@@ -67,7 +67,7 @@ def generate_launch_description():
                         str(float(pos["yaw"])),
                         str(float(pos["pitch"])),
                         str(float(pos["roll"])),
-                        "radar_link",
+                        "base_link",
                         sensor_name,
                     ],
                     output="screen",
