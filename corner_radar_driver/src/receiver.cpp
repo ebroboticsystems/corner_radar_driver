@@ -319,7 +319,7 @@ void Receiver::process_location(
   try { // The driver looks up the transform from sensor1 to base_link
     //this changes only /locations_pcl. Fusion consumes /locations
     geometry_msgs::msg::TransformStamped transform_stamped =
-      tf_buffer->lookupTransform("base_link", frame_id, tf2::TimePointZero);
+      tf_buffer->lookupTransform("radar_link", frame_id, tf2::TimePointZero);
 
     // Extract translation
     double tx = transform_stamped.transform.translation.x;
