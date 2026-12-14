@@ -317,6 +317,7 @@ void Receiver::process_location(
   std::shared_ptr<tf2_ros::Buffer> tf_buffer)
 {
   try { // The driver looks up the transform from sensor1 to base_link
+    //this changes only /locations_pcl. Fusion consumes /locations
     geometry_msgs::msg::TransformStamped transform_stamped =
       tf_buffer->lookupTransform("base_link", frame_id, tf2::TimePointZero);
 
